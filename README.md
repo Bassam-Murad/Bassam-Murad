@@ -2,65 +2,94 @@
 
 ### Senior Data Analyst | Business Intelligence | Power BI | SQL | DAX
 
-I am a **Senior Data Analyst** with professional analytics experience across the **banking and telecommunications sectors**, including **4 years of experience in banking analytics** before moving into telecommunications.
+I am a **Data Analytics Professional with 8+ years of experience** across **Banking, Mobile Telecommunications, and commercial analytics**, specializing in turning complex data into actionable insights and better business decisions.
 
-I turn complex data into clear insights and practical business decisions. My work focuses on **data analytics, business intelligence, KPI reporting, dashboard development, performance analysis, and decision support**, with strong experience using Power BI and Oracle technologies.
+Throughout my career, I have worked with large datasets, built data pipelines and automated reporting solutions, and delivered **500+ targeted reports, dashboards, and analyses** supporting decision-making across multiple business functions.
 
----
-
-## 💼 Industry Experience
-
-### 🏦 Banking
-Four years of data analytics experience in the banking sector, working with business data, reporting, performance analysis, and data-driven decision support.
-
-### 📡 Telecommunications
-Analytics experience focused on customer behavior, market share, revenue, regional performance, customer acquisition and churn, network/site performance, and management dashboards.
-
-Working across both industries has given me experience translating complex business questions into measurable KPIs, analytical models, and clear visual insights.
+My technical focus includes **Power BI, SQL, PL/SQL, DAX, Python, Tableau, Oracle BI, Excel, VBA, and HTML**.
 
 ---
 
-## 🛠️ Core Skills
+## 💼 Professional Experience
 
-- **Power BI** — Interactive dashboards, data modeling, KPI reporting and custom visuals
-- **DAX** — Measures, time intelligence, variance analysis and business KPIs
-- **SQL** — Data analysis, transformation and reporting queries
-- **Oracle PL/SQL** — Procedures, views, automation and data processing
-- **Data Visualization** — Turning complex datasets into clear and actionable insights
-- **Business Intelligence** — Performance monitoring, trend analysis and decision support
-- **Business & Data Analysis** — Translating business questions into measurable analytical solutions
+### 📡 Senior Data Analyst | Mobile Telecommunications
+**2021 – Present**
+
+- Developed **25 dashboards** for subscriber activity and business performance monitoring.
+- Managed analytics for a **1M-customer loyalty program**.
+- Monitored data for approximately **400K national roaming customers** through analytical dashboards.
+- Proposed and implemented a **recommendation system** for personalized offers and bundles.
+- Trained and mentored **20+ team members** in analytical thinking and problem solving.
+
+### 🏦 Data Analyst / MIS Officer | Banking
+**2017 – 2021**
+
+- Optimized ETL processes, reducing data extraction time from **3 hours to 1 hour**.
+- Developed reporting solutions for **credit and retail banking**, supporting oversight of loan portfolios.
+- Automated cash transaction reporting across branches.
+- Designed a **Term Deposit Accounts dashboard** for withdrawal and portfolio monitoring.
+- Automated branch and account-balance reporting to improve financial oversight.
+
+### 📊 Data Analyst | Commercial Analytics
+**2014 – 2017**
+
+- Built a data and reporting infrastructure from the ground up using **SQL and Excel**.
+- Analyzed and presented sales data to support strategic and data-driven sales decisions.
 
 ---
 
-## 📊 Analytics Areas
+## 🛠️ Technical Skills
 
-I am particularly interested in projects involving:
-
-- Customer analytics
-- Banking and financial analytics
-- Market share analysis
-- Revenue and performance analysis
-- Regional performance
-- Customer acquisition and churn
-- Trend and variance analysis
-- KPI dashboards
-- Network and operational analytics
+| Area | Technologies |
+| --- | --- |
+| **Business Intelligence** | Power BI, Tableau, Oracle BI |
+| **Data & Databases** | SQL, Oracle PL/SQL, Data Pipelines, ETL |
+| **Analytics** | Statistical Analysis, KPI Analysis, Trend & Variance Analysis |
+| **Programming** | DAX, Python, VBA, HTML |
+| **Microsoft Tools** | Advanced Excel, Access, PowerPoint, Word |
 
 ---
 
-## 🚀 Portfolio Projects
+## 🚀 Selected Projects
 
-I'm currently building this GitHub portfolio to showcase practical analytics projects using **Power BI, SQL, DAX and PL/SQL** across banking, telecommunications and general business intelligence use cases.
+### 🗺️ Regional Performance Power BI Dashboard
+A management dashboard monitoring daily and monthly performance across **22 cities**, covering **Revenue, Customers, Usage, Sales, and Network Sites**.
 
-Planned projects include:
+- Developed customer-location analytics using site usage and **Most Frequent Location (MFL)** methodology.
+- Implemented **Row-Level Security (RLS)** for controlled access.
+- Centralized regional KPIs for top management and regional managers.
+- Reduced dependence on manual reporting.
 
-- 🏦 Banking Performance & Customer Analytics
-- 📈 Telecom Market Share & Customer Analytics
-- 🗺️ Regional Performance Dashboard
-- 👥 Customer Acquisition & Churn Analysis
-- 📡 Network & Site Performance Analytics
+### 🎯 Loyalty Program Pointing System
+Transferred and optimized a large-scale loyalty processing system.
 
-> Portfolio datasets and examples are anonymized or synthetic and do not contain confidential company or customer information.
+- Developed optimized SQL procedures and database tables.
+- Managed up to **8 million records every 15 minutes**.
+- Enabled near-real-time access to customer points balances.
+- Improved database performance by **20%**.
+
+### 👥 Customer Churn Analysis
+Analytical system for identifying customers who become inactive based on historical activity patterns.
+
+### 💰 High Consumers Analysis
+Customer segmentation identifying the group responsible for the majority of monthly revenue using the **80/20 principle**.
+
+### 📍 Most Frequent Location System
+Determines a customer's primary monthly location based on the sites most frequently used for voice calls and data sessions.
+
+---
+
+## 📚 Certifications
+
+- **Google Advanced Data Analytics** — Google / Coursera, 2026
+- **Microsoft Power BI Data Analyst** — Microsoft / Coursera, 2025
+
+---
+
+## 🎓 Education
+
+**Bachelor's Degree in Management Information Technology**  
+Arab International University
 
 ---
 
@@ -68,17 +97,29 @@ Planned projects include:
 
 **Clear insights. Smarter decisions.**
 
-I enjoy transforming raw data into dashboards and analytical solutions that help stakeholders understand **what happened, why it happened, and where action is needed**.
+I enjoy solving complex analytical problems and transforming raw data into reliable datasets, dashboards, KPIs, and decision-support solutions that help answer:
+
+**What happened? Why did it happen? What should we do next?**
 
 ---
 
-## 📫 Connect
+## 📂 Portfolio
 
+This GitHub profile is being developed as a practical portfolio of projects across:
+
+`Banking Analytics` · `Telecom Analytics` · `Business Intelligence` · `Power BI` · `SQL` · `DAX` · `Data Visualization` · `Customer Analytics`
+
+> All public portfolio projects use anonymized or synthetic data and exclude confidential company and customer information.
+
+---
+
+## 📫 Connect With Me
+
+- **LinkedIn:** [Bassam Murad](https://linkedin.com/in/bassam-murad)
 - **GitHub:** [Bassam-Murad](https://github.com/Bassam-Murad)
-- **LinkedIn:** Coming soon
 
 ---
 
-### Technologies
+### Technology Stack
 
-`Power BI` · `DAX` · `SQL` · `Oracle` · `PL/SQL` · `Data Analytics` · `Business Intelligence` · `Data Visualization`
+`Power BI` · `Tableau` · `Oracle BI` · `SQL` · `PL/SQL` · `DAX` · `Python` · `VBA` · `HTML` · `Excel`
