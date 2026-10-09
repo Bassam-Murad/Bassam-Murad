@@ -2,9 +2,21 @@
 
 ### Senior Data Analyst | Business Intelligence | Power BI | SQL | DAX
 
-I turn complex data into clear insights and practical business decisions.
+I am a **Senior Data Analyst** with professional analytics experience across the **banking and telecommunications sectors**, including **4 years of experience in banking analytics** before moving into telecommunications.
 
-My work focuses on **data analytics, business intelligence, KPI reporting, dashboard development, and performance analysis**, with strong experience building analytical solutions using Power BI and Oracle technologies.
+I turn complex data into clear insights and practical business decisions. My work focuses on **data analytics, business intelligence, KPI reporting, dashboard development, performance analysis, and decision support**, with strong experience using Power BI and Oracle technologies.
+
+---
+
+## 💼 Industry Experience
+
+### 🏦 Banking
+Four years of data analytics experience in the banking sector, working with business data, reporting, performance analysis, and data-driven decision support.
+
+### 📡 Telecommunications
+Analytics experience focused on customer behavior, market share, revenue, regional performance, customer acquisition and churn, network/site performance, and management dashboards.
+
+Working across both industries has given me experience translating complex business questions into measurable KPIs, analytical models, and clear visual insights.
 
 ---
 
@@ -16,6 +28,7 @@ My work focuses on **data analytics, business intelligence, KPI reporting, dashb
 - **Oracle PL/SQL** — Procedures, views, automation and data processing
 - **Data Visualization** — Turning complex datasets into clear and actionable insights
 - **Business Intelligence** — Performance monitoring, trend analysis and decision support
+- **Business & Data Analysis** — Translating business questions into measurable analytical solutions
 
 ---
 
@@ -24,6 +37,7 @@ My work focuses on **data analytics, business intelligence, KPI reporting, dashb
 I am particularly interested in projects involving:
 
 - Customer analytics
+- Banking and financial analytics
 - Market share analysis
 - Revenue and performance analysis
 - Regional performance
@@ -36,10 +50,11 @@ I am particularly interested in projects involving:
 
 ## 🚀 Portfolio Projects
 
-I'm currently building this GitHub portfolio to showcase practical analytics projects using **Power BI, SQL, DAX and PL/SQL**.
+I'm currently building this GitHub portfolio to showcase practical analytics projects using **Power BI, SQL, DAX and PL/SQL** across banking, telecommunications and general business intelligence use cases.
 
-Projects will include:
+Planned projects include:
 
+- 🏦 Banking Performance & Customer Analytics
 - 📈 Telecom Market Share & Customer Analytics
 - 🗺️ Regional Performance Dashboard
 - 👥 Customer Acquisition & Churn Analysis
