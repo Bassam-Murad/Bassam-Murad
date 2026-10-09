@@ -6,7 +6,7 @@ I am a **Data Analytics Professional with 8+ years of experience** across **Bank
 
 Throughout my career, I have worked with large datasets, built data pipelines and automated reporting solutions, and delivered **500+ targeted reports, dashboards, and analyses** supporting decision-making across multiple business functions.
 
-My technical focus includes **Power BI, SQL, PL/SQL, DAX, Python, Tableau, Oracle BI, Excel, VBA, and HTML**.
+My technical focus includes **Power BI, SQL, PL/SQL, DAX, Python, Excel, VBA, and HTML**.
 
 ---
 
