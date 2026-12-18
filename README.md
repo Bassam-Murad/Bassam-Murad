@@ -38,7 +38,7 @@ An executive banking analytics case study for a fictional Canadian retail bank, 
 - Led training for new team members, ensuring smooth onboarding and quick integration.
 - Mentored junior staff, providing guidance to enhance skills and align with team goals.
 
-### Ahli Trust Bank — Data Analyst
+### Bank Audi — Data Analyst
 **April 2017 – April 2021**
 
 - Created key reports that resolved over 50% of identified issues, supporting data-driven decision-making.
